@@ -344,7 +344,7 @@
                 <!-- Integration tests: *IT classes, real Tomcat or several application contexts. Skip with -DskipITs. -->
                 <plugin>
                     <artifactId>maven-failsafe-plugin</artifactId>
-                    <version>3.5.3</version>
+                    <version>3.7.0</version>
                     <configuration>
                         <redirectTestOutputToFile>true</redirectTestOutputToFile>
                         <trimStackTrace>false</trimStackTrace>
